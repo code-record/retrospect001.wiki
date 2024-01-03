@@ -50,8 +50,7 @@
 - 템플릿은 각자 만들어서 사용
 
 ## Join
-함께 하실 분은 여기로 제출해주세요!
-[구글폼 제출하기](https://forms.gle/MY3H7UVL8BoQCRQx5)
+함께 하실 분은 [여기로](https://forms.gle/MY3H7UVL8BoQCRQx5) 제출해주세요!
 
 - 주의사항
   - 불특정 다수에게 노출되는 글인 것을 인지해주세요!
